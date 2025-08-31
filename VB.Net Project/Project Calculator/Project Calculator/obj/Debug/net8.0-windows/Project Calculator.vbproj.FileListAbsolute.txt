@@ -1,0 +1,34 @@
+C:\Users\Admin\source\repos\Project Calculator\Project Calculator\obj\Debug\net8.0-windows\Project_Calculator.Form1.resources
+C:\Users\Admin\source\repos\Project Calculator\Project Calculator\obj\Debug\net8.0-windows\Project Calculator.vbproj.GenerateResource.cache
+C:\Users\Admin\source\repos\Project Calculator\Project Calculator\obj\Debug\net8.0-windows\Project Calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\Project Calculator\Project Calculator\obj\Debug\net8.0-windows\Project Calculator.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\Project Calculator\Project Calculator\obj\Debug\net8.0-windows\Project Calculator.AssemblyInfo.vb
+C:\Users\Admin\source\repos\Project Calculator\Project Calculator\obj\Debug\net8.0-windows\Project Calculator.vbproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\Project Calculator\Project Calculator\bin\Debug\net8.0-windows\Project Calculator.exe
+C:\Users\Admin\source\repos\Project Calculator\Project Calculator\bin\Debug\net8.0-windows\Project Calculator.deps.json
+C:\Users\Admin\source\repos\Project Calculator\Project Calculator\bin\Debug\net8.0-windows\Project Calculator.runtimeconfig.json
+C:\Users\Admin\source\repos\Project Calculator\Project Calculator\bin\Debug\net8.0-windows\Project Calculator.dll
+C:\Users\Admin\source\repos\Project Calculator\Project Calculator\bin\Debug\net8.0-windows\Project Calculator.pdb
+C:\Users\Admin\source\repos\Project Calculator\Project Calculator\obj\Debug\net8.0-windows\Project Calculator.dll
+C:\Users\Admin\source\repos\Project Calculator\Project Calculator\obj\Debug\net8.0-windows\refint\Project Calculator.dll
+C:\Users\Admin\source\repos\Project Calculator\Project Calculator\obj\Debug\net8.0-windows\Project Calculator.pdb
+C:\Users\Admin\source\repos\Project Calculator\Project Calculator\obj\Debug\net8.0-windows\Project Calculator.genruntimeconfig.cache
+C:\Users\Admin\source\repos\Project Calculator\Project Calculator\obj\Debug\net8.0-windows\ref\Project Calculator.dll
+C:\Users\Admin\source\repos\Project Calculator\Project Calculator\obj\Debug\net8.0-windows\Project_Calculator.Resources.resources
+C:\Users\Admin\OneDrive\Desktop\VB.Net Project\Project Calculator\Project Calculator\bin\Debug\net8.0-windows\Project Calculator.exe
+C:\Users\Admin\OneDrive\Desktop\VB.Net Project\Project Calculator\Project Calculator\bin\Debug\net8.0-windows\Project Calculator.deps.json
+C:\Users\Admin\OneDrive\Desktop\VB.Net Project\Project Calculator\Project Calculator\bin\Debug\net8.0-windows\Project Calculator.runtimeconfig.json
+C:\Users\Admin\OneDrive\Desktop\VB.Net Project\Project Calculator\Project Calculator\bin\Debug\net8.0-windows\Project Calculator.dll
+C:\Users\Admin\OneDrive\Desktop\VB.Net Project\Project Calculator\Project Calculator\bin\Debug\net8.0-windows\Project Calculator.pdb
+C:\Users\Admin\OneDrive\Desktop\VB.Net Project\Project Calculator\Project Calculator\obj\Debug\net8.0-windows\Project_Calculator.Form1.resources
+C:\Users\Admin\OneDrive\Desktop\VB.Net Project\Project Calculator\Project Calculator\obj\Debug\net8.0-windows\Project_Calculator.Resources.resources
+C:\Users\Admin\OneDrive\Desktop\VB.Net Project\Project Calculator\Project Calculator\obj\Debug\net8.0-windows\Project Calculator.vbproj.GenerateResource.cache
+C:\Users\Admin\OneDrive\Desktop\VB.Net Project\Project Calculator\Project Calculator\obj\Debug\net8.0-windows\Project Calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Desktop\VB.Net Project\Project Calculator\Project Calculator\obj\Debug\net8.0-windows\Project Calculator.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Desktop\VB.Net Project\Project Calculator\Project Calculator\obj\Debug\net8.0-windows\Project Calculator.AssemblyInfo.vb
+C:\Users\Admin\OneDrive\Desktop\VB.Net Project\Project Calculator\Project Calculator\obj\Debug\net8.0-windows\Project Calculator.vbproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\VB.Net Project\Project Calculator\Project Calculator\obj\Debug\net8.0-windows\Project Calculator.dll
+C:\Users\Admin\OneDrive\Desktop\VB.Net Project\Project Calculator\Project Calculator\obj\Debug\net8.0-windows\refint\Project Calculator.dll
+C:\Users\Admin\OneDrive\Desktop\VB.Net Project\Project Calculator\Project Calculator\obj\Debug\net8.0-windows\Project Calculator.pdb
+C:\Users\Admin\OneDrive\Desktop\VB.Net Project\Project Calculator\Project Calculator\obj\Debug\net8.0-windows\Project Calculator.genruntimeconfig.cache
+C:\Users\Admin\OneDrive\Desktop\VB.Net Project\Project Calculator\Project Calculator\obj\Debug\net8.0-windows\ref\Project Calculator.dll
